@@ -87,6 +87,9 @@ home_cta: false
         <p class="hao-home-eyebrow">Latest notes</p>
         <h2 id="latest-notes-title">Recent writing from Hao's Notes.</h2>
         <p>A compact chronological window into current research, build logs, field notes, and essays.</p>
+        <div class="hao-home-archive-links">
+          <a href="{{ '/blog/' | relative_url }}">Full notes archive</a>
+        </div>
       </div>
       <div class="hao-home-note-list">
         {% assign latest_notes_limit = latest_notes_feature.limit | default: 3 %}
@@ -102,9 +105,6 @@ home_cta: false
           </article>
         {% endfor %}
       </div>
-      <div class="hao-home-archive-links">
-        <a href="{{ '/blog/' | relative_url }}">Full notes archive</a>
-      </div>
     </section>
   {% endif %}
 
@@ -113,6 +113,10 @@ home_cta: false
       <p class="hao-home-eyebrow">Projects &amp; code</p>
       <h2 id="selected-work-title">Selected work beyond the active product list.</h2>
       <p>A non-repeating selection drawn from the project and repository archives: research programmes, offshore field work, open-source tools, and teaching artifacts.</p>
+      <div class="hao-home-archive-links">
+        <a href="{{ '/projects/' | relative_url }}">Full project archive</a>
+        <a href="{{ '/repositories/' | relative_url }}">Repository archive</a>
+      </div>
     </div>
 
     <div class="hao-home-system-stack">
@@ -149,11 +153,6 @@ home_cta: false
           </div>
         </section>
       {% endfor %}
-    </div>
-
-    <div class="hao-home-archive-links">
-      <a href="{{ '/projects/' | relative_url }}">Full project archive</a>
-      <a href="{{ '/repositories/' | relative_url }}">Repository archive</a>
     </div>
   </section>
 
@@ -229,7 +228,7 @@ home_cta: false
       <h2 id="contact-title">Book a conversation or browse the full record.</h2>
     </div>
     <div class="hao-home-contact-links">
-      <a href="https://calendar.app.google/UQ267iEs4MTAGFSd7" target="_blank" rel="noopener noreferrer">Book a chat</a>
+      <a class="hao-home-contact-primary" href="https://calendar.app.google/UQ267iEs4MTAGFSd7" target="_blank" rel="noopener noreferrer">Book a chat</a>
       <a href="https://github.com/liuh886" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/liuzhihao" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="{{ '/cv/' | relative_url }}">CV</a>

@@ -468,6 +468,56 @@ p.hao-home-kind {
   align-content: start;
 }
 
+/* Navbar: al-folio fades the whole bar with opacity, so scrolled headings
+   ghost through it. Keep the bar itself opaque and frost the background. */
+.hao-home-page #navbar {
+  opacity: 1;
+  background: color-mix(in srgb, var(--global-bg-color) 82%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid color-mix(in srgb, var(--global-divider-color) 75%, transparent);
+}
+
+/* Section headers travel with their much taller content column; the archive
+   links live in the header so they stay reachable while scrolling. */
+.hao-home-section-header {
+  position: sticky;
+  top: 5.5rem;
+  align-self: start;
+}
+
+.hao-home-section-header .hao-home-archive-links {
+  margin-top: 1.1rem;
+}
+
+/* Cards in a row are equal height; pin the action links to the card bottom
+   so side-by-side cards share one baseline. */
+.hao-home-card,
+.hao-home-record,
+.hao-home-note {
+  display: flex;
+  flex-direction: column;
+}
+
+.hao-home-card .hao-home-links,
+.hao-home-record .hao-home-links {
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.hao-home-note > .hao-home-text-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+/* One primary contact action; the rest stay quiet outline pills. */
+.hao-home-contact-links a.hao-home-contact-primary {
+  border-color: color-mix(in srgb, var(--hao-home-accent) 55%, var(--hao-home-line));
+  background: var(--hao-home-soft);
+  color: var(--hao-home-accent);
+}
+
 @media (max-width: 992px) {
   .hao-home-page {
     --hao-alfolio-content-shell-max: 64rem;
@@ -498,6 +548,10 @@ p.hao-home-kind {
   .hao-home-section,
   .hao-home-contact {
     grid-template-columns: 1fr;
+  }
+
+  .hao-home-section-header {
+    position: static;
   }
 }
 
