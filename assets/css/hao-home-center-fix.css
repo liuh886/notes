@@ -478,16 +478,26 @@ p.hao-home-kind {
   border-bottom: 1px solid color-mix(in srgb, var(--global-divider-color) 75%, transparent);
 }
 
-/* Section headers travel with their much taller content column; the archive
-   links live in the header so they stay reachable while scrolling. */
+/* Section headers travel with their much taller content column. Archive
+   links anchor to the bottom of the left rail, so the column reads as a
+   composed rail — title at the top, archive entries at the bottom — instead
+   of a short header over a long empty band. */
 .hao-home-section-header {
   position: sticky;
   top: 5.5rem;
   align-self: start;
+  display: flex;
+  flex-direction: column;
+}
+
+.hao-home-section-header:has(.hao-home-archive-links) {
+  height: calc(100vh - 7rem);
+  max-height: 100%;
 }
 
 .hao-home-section-header .hao-home-archive-links {
-  margin-top: 1.1rem;
+  margin-top: auto;
+  padding-top: 1.1rem;
 }
 
 /* Cards in a row are equal height; pin the action links to the card bottom
@@ -552,6 +562,15 @@ p.hao-home-kind {
 
   .hao-home-section-header {
     position: static;
+  }
+
+  .hao-home-section-header:has(.hao-home-archive-links) {
+    height: auto;
+  }
+
+  .hao-home-section-header .hao-home-archive-links {
+    margin-top: 1.1rem;
+    padding-top: 0;
   }
 }
 

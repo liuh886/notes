@@ -28,7 +28,7 @@ module SiteVisualPolish
     "legal-page.css"
   ].freeze
 
-  STYLESHEET_VERSION = "20260809-legal".freeze
+  STYLESHEET_VERSION = "20261224-home-polish".freeze
 
   # One row per non-homepage surface that needs a scoping body class. Adding a
   # surface means adding a row, not a new post-render method. The homepage keeps
