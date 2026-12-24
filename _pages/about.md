@@ -161,6 +161,10 @@ home_cta: false
       <p class="hao-home-eyebrow">Notes &amp; publications</p>
       <h2 id="notes-publications-title">Formal outputs and selected working notes.</h2>
       <p>Formal research outputs are kept distinct from projects; the notes selection points to actual writing from the blog rather than repeating product descriptions.</p>
+      <div class="hao-home-archive-links">
+        <a href="{{ '/publications/' | relative_url }}">Publication archive</a>
+        <a href="{{ '/blog/' | relative_url }}">Full notes archive</a>
+      </div>
     </div>
 
     <div class="hao-home-knowledge-grid">
@@ -190,9 +194,6 @@ home_cta: false
             </article>
           {% endfor %}
         </div>
-        <div class="hao-home-archive-links">
-          <a href="{{ '/publications/' | relative_url }}">Publication archive</a>
-        </div>
       </div>
 
       <div class="hao-home-knowledge-panel" id="notes">
@@ -214,9 +215,6 @@ home_cta: false
               {% endif %}
             </article>
           {% endfor %}
-        </div>
-        <div class="hao-home-archive-links">
-          <a href="{{ '/blog/' | relative_url }}">Full notes archive</a>
         </div>
       </div>
     </div>
