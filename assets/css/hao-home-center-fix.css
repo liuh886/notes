@@ -490,6 +490,14 @@ p.hao-home-kind {
   flex-direction: column;
 }
 
+/* The atmosphere layer lifts #current-work children with position: relative
+   (its ::before texture sits at z-index 0). That out-specifies the sticky
+   rule above and leaves top: 5.5rem shifting the header down instead.
+   Restore sticky for this header explicitly. */
+.hao-home-page #current-work > .hao-home-section-header {
+  position: sticky;
+}
+
 .hao-home-section-header:has(.hao-home-archive-links) {
   height: calc(100vh - 7rem);
   max-height: 100%;
