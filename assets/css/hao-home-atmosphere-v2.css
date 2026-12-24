@@ -87,6 +87,13 @@
   overflow: hidden;
 }
 
+/* clip (unlike hidden) creates no scroll container, so the sticky section
+   headers in hao-home-center-fix.css can stick within their section while
+   the ::before texture stays clipped to it. */
+.hao-home-page .hao-home-section {
+  overflow: clip;
+}
+
 .hao-home-page .hao-home-section::before,
 .hao-home-page .hao-home-contact::before {
   position: absolute;
