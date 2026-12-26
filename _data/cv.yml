@@ -80,11 +80,11 @@ cv:
         releaseDate: 2026
         summary: "Report on China's domestic CCUS industry development, presented at the ESG30 forum on 13 November 2026 and included in the 2026 China ESG Development White Paper. Focus: building the Digital Base for CCUS clusters — agent-driven digital MRV."
 
-      - title: Snow Distribution Patterns from Satellite Laser Altimetry
+      - title: Retrieving snow depth distribution by downscaling ERA5 Reanalysis with ICESat-2 laser altimetry
         authors:
           - Zhihao Liu
-          - Désirée Treichler
           - Simon Filhol
+          - Désirée Treichler
         publisher: Cold Regions Science and Technology
         releaseDate: 2025
         summary: Cryosphere remote sensing and machine learning.
