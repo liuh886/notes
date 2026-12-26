@@ -176,6 +176,19 @@ module SiteVisualPolish
     page.output = page.output.sub(navbar_container, "\\1\n      #{brand}")
   end
 
+  # Keep the theme's existing home link, accessible name and navigation behavior.
+  def self.apply_isoline_logo(page)
+    return unless page.output.include?("navbar-brand")
+    return if page.output.include?("data-isoline-logo")
+
+    baseurl = page.site.config["baseurl"].to_s.sub(%r{/$}, "")
+    logo = %(<img data-isoline-logo="true" src="#{baseurl}/assets/img/isoline.svg" width="39" height="24" alt="" style="vertical-align:middle;margin-right:7px">)
+    brand = %r{<a\b[^>]*\bclass=["'][^"']*\bnavbar-brand\b[^"']*["'][^>]*>}i
+    page.output = page.output.sub(%r{<nav\b[^>]*>.*?</nav>}mi) do |nav|
+      nav.sub(brand) { |anchor| anchor + logo }
+    end
+  end
+
   def self.apply_home_profile_alt(page)
     return unless home_page?(page)
 
@@ -274,6 +287,7 @@ end
     SiteVisualPolish.apply_home_body_class(page)
     SiteVisualPolish.apply_surface_body_class(page)
     SiteVisualPolish.apply_home_navbar_brand(page)
+    SiteVisualPolish.apply_isoline_logo(page)
     SiteVisualPolish.apply_home_profile_alt(page)
     SiteVisualPolish.apply_page_stylesheets(page)
     SiteVisualPolish.apply_footer_legal_links(page)

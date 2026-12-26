@@ -21,7 +21,7 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: climate data science, energy transition, climate risk, geospatial, remote sensing, machine learning, downscaling, bias correction, bayesian inference, kalman filtering, decision tooling # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 📓 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: isoline-icon.svg
 
 url: https://zhihaol.eu.org # the base hostname & protocol for your site
 alternate_site_name: "Hao's Notes"
