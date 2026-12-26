@@ -2,7 +2,7 @@ cv:
   name: Zhihao LIU
   label: Climate & Energy Data Scientist
   email: liuzhihao109[at]foxmail.com
-  location: Oslo / Bergen, Norway
+  location: Tianjin, China
   image: ""
 
   social_networks:
@@ -19,6 +19,9 @@ cv:
         start_date: 2024-07
         end_date: present
         summary: Client-facing work translating technical constraints into commercial proposals and delivery plans; architecting Digital Carbon Monitoring & MRV frameworks to strengthen a data-to-decision mindset.
+        highlights:
+          - "Caixin ESG30 Young Scholar (2026): authored the report on building the Digital Base for CCUS clusters, presented at the ESG30 forum in November 2026 and included in the 2026 China ESG Development White Paper."
+          - Designing agent-driven digital MRV and CCUS policy/market intelligence tooling, linking monitoring evidence to commercial decisions.
 
       - company: LIU GEOCONSULTING
         position: Principal
@@ -56,7 +59,7 @@ cv:
         studyType: M.Sc.
         start_date: 2021
         end_date: 2023
-        score: GPA 3.9/4.0
+        score: GPA 3.875/4.0
         highlights:
           - "Thesis: Snow depth retrieval and downscaling using satellite laser altimetry, machine learning, and climate reanalysis."
 
@@ -69,7 +72,7 @@ cv:
         highlights:
           - "Thesis: A WebGIS system for urban infrastructure management."
 
-    Publications:
+    Publications, Awards & IP:
       - title: Caixin ESG30 Young Scholars
         authors:
           - Zhihao Liu
@@ -77,9 +80,11 @@ cv:
         releaseDate: 2026
         summary: "Report on China's domestic CCUS industry development, presented at the ESG30 forum on 13 November 2026 and included in the 2026 China ESG Development White Paper. Focus: building the Digital Base for CCUS clusters — agent-driven digital MRV."
 
-      - title: Retrieving snow depth distribution by downscaling ERA5 reanalysis with ICESat-2 laser altimetry
+      - title: Snow Distribution Patterns from Satellite Laser Altimetry
         authors:
           - Zhihao Liu
+          - Désirée Treichler
+          - Simon Filhol
         publisher: Cold Regions Science and Technology
         releaseDate: 2025
         summary: Cryosphere remote sensing and machine learning.
@@ -95,6 +100,27 @@ cv:
           - Zhihao Liu
         publisher: Student presentation at SDG Conference, University of Oslo
         releaseDate: 2023
+
+      - title: First Prize, CNPC Training Design Competition
+        authors:
+          - Zhihao Liu
+        publisher: China National Petroleum Corporation (CNPC)
+        releaseDate: 2020
+        summary: "Group-level award for the training design 《勘探者号：浪花舞者》."
+
+      - title: Special Prize, BGP Overseas Technology Exchange Conference
+        authors:
+          - Zhihao Liu
+        publisher: BGP, CNPC
+        releaseDate: 2020
+        summary: For the Norway Q35 high-density towed-streamer and OBN simultaneous acquisition solution.
+
+      - title: Young Post Expert （青年岗位能手）
+        authors:
+          - Zhihao Liu
+        publisher: Hebei Provincial SASAC
+        releaseDate: 2019
+        summary: Provincial honour recognising key technical contributions to global offshore exploration programmes.
 
       - title: An identification system for underwater seismic devices
         authors:
