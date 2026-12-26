@@ -137,7 +137,7 @@ module SiteVisualPolish
 
     page.output = page.output.sub(
       %r{(<a class="anchor" id="publications"></a>\s*<div class="card mt-3 p-3">\s*<h3 class="card-title font-weight-medium">)Publications(</h3>)},
-      "\\1Publications &amp; Patent\\2"
+      "\\1Publications, Awards &amp; IP\\2"
     )
   end
 
