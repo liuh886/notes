@@ -102,26 +102,14 @@ cv:
         publisher: Student presentation at SDG Conference, University of Oslo
         releaseDate: 2023
 
-      - title: First Prize, CNPC Training Design Competition
-        authors:
-          - Zhihao Liu
-        publisher: China National Petroleum Corporation (CNPC)
-        releaseDate: 2020
-        summary: "Group-level award for the training design 《勘探者号：浪花舞者》."
 
-      - title: Special Prize, BGP Overseas Technology Exchange Conference
+      - title: First Prize, BGP Overseas Technology Exchange Conference
         authors:
           - Zhihao Liu
         publisher: BGP, CNPC
         releaseDate: 2020
         summary: For the Norway Q35 high-density towed-streamer and OBN simultaneous acquisition solution.
 
-      - title: Young Post Expert （青年岗位能手）
-        authors:
-          - Zhihao Liu
-        publisher: Hebei Provincial SASAC
-        releaseDate: 2019
-        summary: Provincial honour recognising key technical contributions to global offshore exploration programmes.
 
       - title: An identification system for underwater seismic devices
         authors:
